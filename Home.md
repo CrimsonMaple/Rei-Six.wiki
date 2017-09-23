@@ -1,24 +1,23 @@
 **Credits**
-Cakes team for teaching me a few things and just being helpful in general! And for ROP/mset related code, and crypto libs.
+Rei6 is a continuation of ReiNAND by Rei, being developed by CrimsonMaple and testing done by Lilith Valentine
+We would like to provide thanks to all those involved in no particular order
 
-3DBREW for saving me plenty of reverse engineering time.
+* Cakes team for teaching me a few things and just being helpful in general! And for ROP/mset related code, and crypto libs.
 
-Patois/Cakes for CakesBrah.
+* 3DBREW for saving me plenty of reverse engineering time.
 
-Yifanlu for custom loader module!
+* Patois/Cakes for CakesBrah.
 
-Steveice10/Gudenaurock for helping a lot with arm11 stuff!
+* Yifanlu for custom loader module!
 
-Normmatt for sdmmc.c and generally being helpful!
+* Steveice10/Gudenaurock for helping a lot with arm11 stuff!
 
-Luma Dev Team for their AGB/TWL patches, and being generally helpful! No, Seriously.
+* Normmatt for sdmmc.c and generally being helpful!
 
-MidKid and Delebile for the reboot code.
+* Luma Dev Team for their AGB/TWL patches, and being generally helpful! No, Seriously.
 
-CrimsonMaple for continuing ReiNAND.
+* MidKid and Delebile for the reboot code.
 
-Reisyukaku for coding the original ReiNAND.
+* Reisyukaku for coding the original ReiNAND.
 
-Lilith Valentine for helping to reboot the project and testing.
-
-The community for your support and help!
+* The community for your support and help!
