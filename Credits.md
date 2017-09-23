@@ -1,4 +1,3 @@
-**Credits**
 Rei6 is a continuation of ReiNAND by Rei, being developed by CrimsonMaple and testing done by Lilith Valentine
 We would like to provide thanks to all those involved in no particular order
 
