@@ -1,4 +1,4 @@
-Rei-Six is a continuation of ReiNAND, being developed by CrimsonMaple and testing done by Lilith Valentine.
+Rei-Six is a continuation of ReiNAND, being developed by CrimsonMaple and long term testing done by Lilith Valentine.
 
 We would like to provide thanks to all those involved in no particular order.
 
