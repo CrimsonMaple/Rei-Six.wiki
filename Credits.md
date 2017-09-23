@@ -14,7 +14,7 @@ We would like to provide thanks to all those involved in no particular order.
 
 * Normmatt for sdmmc.c, and generally being helpful!
 
-* Luma Team for their AGB/TWL patches, and being generally helpful! No, Seriously.
+* Luma Team for their AGB/TWL patches, and being generally helpful! No, Seriously!
 
 * MidKid and Delebile for the reboot code.
 
