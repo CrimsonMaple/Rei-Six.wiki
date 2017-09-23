@@ -1,4 +1,4 @@
-Rei6 is a continuation of ReiNAND by Rei, being developed by CrimsonMaple and testing done by Lilith Valentine
+Rei6 is a continuation of ReiNAND, being developed by CrimsonMaple and testing done by Lilith Valentine
 We would like to provide thanks to all those involved in no particular order
 
 * Cakes team for teaching me a few things and just being helpful in general! And for ROP/mset related code, and crypto libs.
