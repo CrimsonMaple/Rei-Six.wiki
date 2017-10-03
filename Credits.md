@@ -16,6 +16,8 @@ We would like to provide thanks to all those involved in no particular order.
 
 * Luma Team for their AGB/TWL patches, and being generally helpful! No, Seriously!
 
+* Archshift for his i2c code from decrypt9!
+
 * MidKid and Delebile for the reboot code.
 
 * Reisyukaku for coding the original ReiNAND, and being a great mentor!
