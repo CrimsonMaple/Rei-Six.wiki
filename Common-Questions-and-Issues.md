@@ -1,9 +1,9 @@
 **Question:** I'm on a firmware lower than 11.4 and Rei-Six won't boot! HALP PLZ.
 
 **Technical Answer:** Currently, Rei-Six runs by using Native_Firm binaries xored by the memekey.
-Essentially, this means it doesn't use the same firmware as the one you are on. This leads to issues on 3dses (plural?) with lower firmwares, and is not very future proof for later versions, encase say, Nintendo decides to update the Native_Firm to patch some exploit. You can fix this by using the commits feature and going back in the commit history to where you can find a firmware.bin for your firmware exists. If you can't find one, use the commits for the original ReiNand.
+Essentially, this means it doesn't use the same firmware as the one you are on. This leads to issues on 3dses (plural?) with lower firmwares, and is not very future proof for later versions, encase say, Nintendo decides to update the Native_Firm to patch some exploit. You can fix this by using the commits feature and going back in the commit history to where you can find a firmware.bin for your firmware exists. If you can't find one, use the commits for the original ReiNand. Alternatively, use Luma to update to 11.6 and then load up Rei-Six.
 
-**Answer for the rest of us:** You need to go look for an older firmware.bin in the commit history. Annoying, yeah. Sorry, I hate it too. I want to fix that.
+**Answer for the rest of us:** You need to go look for an older firmware.bin in the commit history. Annoying, yeah. Sorry, I hate it too. I want to fix that. Alternatively, use Luma to update to 11.6 and then load up Rei-Six.
 ***
 **Question:** Is Rei-Six any better than Luma?
 
