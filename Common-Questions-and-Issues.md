@@ -15,5 +15,4 @@ Essentially, this means it doesn't use the same firmware as the one you are on. 
 ***
 **Question:** Why are you making this? It's a lame and stupid project.
 
-**Answer:** First off, I disliked Luma, I don't know why, I just never liked the project. I respect the authors, and use tons of their code because I'm not talented enough yet to write these patches on my own. So, I made Rei-Six as a joke with my friend, mostly because I just didn't wanna use Luma.
-
+**Answer:** I disliked Luma, I don't know why, I just never liked the project. I guess the project never quite filled my wants. I also wanted to create something to call my own, I guess that's why. I respect the authors, and use tons of their code because I'm not talented enough yet to write these patches on my own. So, I made Rei-Six as a joke with my friend.
