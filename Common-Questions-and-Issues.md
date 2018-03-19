@@ -14,4 +14,4 @@
 ***
 **Question:** Why are you making this?
 
-**Answer:** I disliked Luma, I don't know why, I just never liked the project. I guess the project never quite filled my wants. I also wanted to create something to call my own, I guess that's why. I respect the authors, and use tons of their code because I'm not talented enough yet to write these patches on my own. So, I made Rei-Six as a joke with my friend.
+**Answer:** I disliked Luma, I don't know why, I just never liked the project. I guess the project never quite filled my wants. I also wanted to create something to call my own. I wanted to learn how to write code and do exploitation. The community seemed a little cold so I kept to myself learning as I went. I respect the authors of Luma and use tons of their code because I'm not talented enough yet to write these patches on my own. I really appreciate their work for teaching me so much about the 3ds and the workings of a CFW.
