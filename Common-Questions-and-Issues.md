@@ -1,6 +1,6 @@
 **Question:** I'm on a firmware lower than 11.4 and Rei-Six won't boot!
 
-**Technical Answer:** Rei-Six loads SysNand by using the binaries located on the NAND of the 3ds, and the paths are hard coded for 11.6. This could be changed in the future, but at this moment i'm currently using this method.
+**Technical Answer:** Rei-Six loads SysNand by using the binaries located on the NAND of the 3ds, and the paths are hard coded for 11.6. This could be changed in the future, but at this moment i'm using this method.
 
 **Answer for the rest of us:** You need to update to use this update. Sorry! Current limitation of the update! This could be fixed in a future commit!
 ***
