@@ -1,9 +1,8 @@
-**Question:** I'm on a firmware lower than 11.4 and Rei-Six won't boot! HALP PLZ.
+**Question:** I'm on a firmware lower than 11.4 and Rei-Six won't boot!
 
-**Technical Answer:** Currently, Rei-Six runs by using Native_Firm binaries xored by the memekey.
-Essentially, this means it doesn't use the same firmware as the one you are on. This leads to issues on 3dses (plural?) with lower firmwares, and is not very future proof for later versions, encase say, Nintendo decides to update the Native_Firm to patch some exploit. You can fix this by using the commits feature and going back in the commit history to where you can find a firmware.bin for your firmware exists. If you can't find one, use the commits for the original ReiNand. Alternatively, use Luma to update to 11.6 and then load up Rei-Six.
+**Technical Answer:** Rei-Six loads SysNand by using the binaries located on the NAND of the 3ds, and the paths are hard coded for 11.6. This could be changed in the future, but at this moment i'm currently using this method.
 
-**Answer for the rest of us:** You need to go look for an older firmware.bin in the commit history. Annoying, yeah. Sorry, I hate it too. I want to fix that. Alternatively, use Luma to update to 11.6 and then load up Rei-Six.
+**Answer for the rest of us:** You need to update to use this update. Sorry! Current limitation of the update! This could be fixed in a future commit!
 ***
 **Question:** Is Rei-Six any better than Luma?
 
@@ -11,7 +10,7 @@ Essentially, this means it doesn't use the same firmware as the one you are on. 
 ***
 **Question:** There is no chainloader! HALP.
 
-**Answer:** There isn't one, and there will never be one on Rei-Six. I see it as a bloat feature, that can really just be left to the bootloader. Use something like GM9 as your bootloader if you need a chainloader. I'm not adding one to Rei-Six.
+**Answer:** There isn't one, and there will never be one on Rei-Six. I see it as a bloat feature, that can really just be left to the bootloader. Use something like FastBoot 3DS as your bootloader if you need a chainloader. I'm not adding one to Rei-Six.
 ***
 **Question:** Why are you making this? It's a lame and stupid project.
 
